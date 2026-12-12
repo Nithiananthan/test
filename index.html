@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Surprise For Mathumitha 🎁</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+<style>
+    body.surprise-page {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        background: linear-gradient(
+            135deg,
+            #071b3a,
+            #123c78,
+            #2878bd,
+            #a1d9ff
+        ) !important;
+
+        background-attachment: fixed;
+    }
+
+    .surprise-card {
+        width: 100%;
+        max-width: 550px;
+        padding: 40px 25px;
+        border-radius: 30px;
+
+        background: rgba(180, 220, 255, 0.18);
+        backdrop-filter: blur(15px);
+
+        border: 1px solid rgba(255,255,255,0.5);
+
+        box-shadow: 0 10px 40px rgba(0,30,90,0.4);
+
+        animation: appear 1s ease;
+    }
+
+    .surprise-card h1 {
+        color: white;
+        text-shadow: 0 0 15px #40bfff;
+    }
+
+    .sender {
+        color: #d8f0ff;
+        font-size: 27px;
+        font-weight: bold;
+        margin: 20px;
+    }
+
+    .yes-btn {
+        background: linear-gradient(45deg, #0066cc, #42a5f5);
+    }
+
+    .no-btn {
+        background: linear-gradient(45deg, #263c75, #607dba);
+    }
+
+    .teddy-section {
+        display: none;
+        margin-top: 25px;
+        animation: appear 1s ease;
+    }
+
+    .teddy {
+        font-size: 110px;
+        animation: bounce 1.5s infinite;
+    }
+
+    .teddy-section h2 {
+        color: white;
+        text-shadow: 0 0 15px #55baff;
+    }
+	
+.birthday-age {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 20px 0;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 0 8px #ffffff,
+        0 0 18px #00bfff,
+        0 0 35px #1e90ff;
+
+    animation: birthdayGlow 2s infinite alternate;
+}
+
+@keyframes birthdayGlow {
+    from {
+        transform: scale(1);
+        text-shadow: 0 0 10px #87cefa;
+    }
+
+    to {
+        transform: scale(1.08);
+        text-shadow:
+            0 0 15px white,
+            0 0 30px #00bfff,
+            0 0 45px #1e90ff;
+    }
+}
+
+@media (max-width: 600px) {
+    .birthday-age {
+        font-size: 19px;
+    }
+}
+
+</style>
+
+
+</head>
+
+<body class="surprise-page">
+
+    <div class="surprise-card">
+
+        
+	<div style="font-size:75px;">🎁</div>
+
+	<div class="birthday-age">
+		✨ HAPPY 19TH BIRTHDAY ✨
+	</div>
+
+	<h1>A Birthday Surprise!</h1>
+
+
+        <h2>Hey Mathumitha! 💗</h2>
+
+        <p>
+            There is a special birthday gift
+            waiting for you!
+        </p>
+
+        <p>
+            This gift is from your
+            <b>Stranger Friend</b>
+        </p>
+
+        <div class="sender">
+            Nithiananthan ❤️
+        </div>
+
+        <h3>Would you like to open it? 🥰</h3>
+
+        <div class="choice-buttons">
+
+            <button class="yes-btn" onclick="openSurprise()">
+                YES 💖
+            </button>
+
+            <button class="no-btn" onclick="showTeddy()">
+                NO 🙈
+            </button>
+
+        </div>
+
+        <div class="teddy-section" id="teddySection">
+
+            <div class="teddy">🧸</div>
+
+            <h2>Please press YES button! 🥺</h2>
+
+            <p>
+                Your surprise is waiting for you! 🎁
+            </p>
+
+            <button class="yes-btn" onclick="openSurprise()">
+                Okay, YES! ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function openSurprise() {
+
+            window.location.href = "birthday.html";
+
+        }
+
+        function showTeddy() {
+
+            document.getElementById("teddySection").style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+</html>

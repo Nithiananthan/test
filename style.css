@@ -1,0 +1,550 @@
+
+/* =====================================
+   MATHUMITHA'S BIRTHDAY WEBSITE
+   COMPLETE BLUE DREAM THEME 💙
+===================================== */
+
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    padding: 30px 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+
+/* 2. BLUE BACKGROUNDS */
+
+.home {
+    background: linear-gradient(
+        135deg,
+        #071b3a,
+        #123c78,
+        #2878bd,
+        #87ceeb
+    );
+
+    background-attachment: fixed;
+}
+
+.memories {
+    background: linear-gradient(
+        135deg,
+        #141e46,
+        #2455a4,
+        #4682d8,
+        #a6d8ff
+    );
+
+    background-attachment: fixed;
+}
+
+.wishes {
+    background: linear-gradient(
+        135deg,
+        #0b1d3a,
+        #174a8b,
+        #347fc4,
+        #8ecae6
+    );
+
+    background-attachment: fixed;
+}
+
+.surprise-page {
+    background: linear-gradient(
+        135deg,
+        #071b3a,
+        #123c78,
+        #2878bd,
+        #a1d9ff
+    );
+
+    background-attachment: fixed;
+}
+
+
+/* 3. MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 900px;
+
+    padding: 40px 25px;
+
+    border-radius: 30px;
+
+    background: rgba(220, 240, 255, 0.16);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    box-shadow: 0 10px 40px rgba(0,30,90,0.35);
+
+    animation: appear 1s ease;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* 4. HEADINGS AND TEXT */
+
+h1 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 20px 0;
+}
+
+h3 {
+    margin: 15px 0;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+.top-text {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #d8f0ff;
+}
+
+
+/* 5. GLOWING BIRTHDAY TEXT */
+
+.glow {
+    color: #ffffff;
+
+    text-shadow:
+        0 0 10px #ffffff,
+        0 0 20px #87cefa,
+        0 0 40px #1e90ff,
+        0 0 60px #00bfff;
+
+    animation: glowEffect 2s infinite alternate;
+}
+
+.name {
+    font-size: 32px;
+    color: #d9f2ff;
+}
+
+.special-line {
+    font-weight: bold;
+    font-size: 19px;
+    color: #e1f5ff;
+}
+
+
+/* 6. BIRTHDAY CAKE */
+
+.birthday-cake {
+    font-size: 90px;
+    margin: 25px;
+    animation: bounce 1.5s infinite;
+}
+
+
+/* 7. BUTTONS */
+
+button {
+    background: linear-gradient(
+        45deg,
+        #0756a5,
+        #2196f3,
+        #65c7ff
+    );
+
+    color: white;
+
+    padding: 15px 28px;
+    margin: 12px 5px;
+
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 40px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #8ed8ff;
+}
+
+.yes-btn {
+    background: linear-gradient(
+        45deg,
+        #0066cc,
+        #42a5f5
+    );
+
+    min-width: 120px;
+}
+
+.no-btn {
+    background: linear-gradient(
+        45deg,
+        #263c75,
+        #607dba
+    );
+
+    min-width: 120px;
+}
+
+.gift-button {
+    background: linear-gradient(
+        45deg,
+        #0756a5,
+        #42a5f5
+    );
+}
+
+
+/* 8. PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+
+    margin: 35px auto;
+
+    max-width: 650px;
+}
+
+.memory {
+    background: rgba(230, 245, 255, 0.95);
+
+    color: #124477;
+
+    padding: 12px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 5px 20px rgba(0,40,100,0.25);
+
+    transition: 0.4s;
+}
+
+.memory:hover {
+    transform: translateY(-10px) rotate(-2deg);
+}
+
+.memory img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+}
+
+.memory h3 {
+    font-size: 16px;
+    color: #124477;
+}
+
+
+/* 9. MEMORY VIDEO */
+
+.video-title {
+    margin-top: 30px;
+}
+
+.memory-video {
+    width: 100%;
+    max-width: 550px;
+
+    border-radius: 20px;
+
+    margin: 20px 0;
+
+    border: 3px solid white;
+}
+
+
+/* 10. FINAL BIRTHDAY LETTER */
+
+.big-heart {
+    font-size: 65px;
+    animation: heartbeat 1s infinite;
+}
+
+.letter {
+    background: rgba(235, 247, 255, 0.96);
+
+    color: #174a7e;
+
+    padding: 25px;
+
+    margin: 25px 0;
+
+    border-radius: 20px;
+
+    line-height: 1.8;
+}
+
+.letter p {
+    font-size: 16px;
+}
+
+
+/* 11. SURPRISE GIFT MESSAGE */
+
+.gift-message {
+    display: none;
+
+    margin: 25px auto;
+
+    padding: 25px;
+
+    max-width: 500px;
+
+    border-radius: 20px;
+
+    background: rgba(235, 247, 255, 0.96);
+
+    color: #0756a5;
+
+    font-size: 23px;
+
+    font-weight: bold;
+
+    animation: appear 1s ease;
+}
+
+
+/* 12. FLOATING HEARTS */
+
+.floating-hearts {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 0;
+}
+
+.floating-heart {
+    position: absolute;
+
+    bottom: -50px;
+
+    animation: floatUp 6s linear forwards;
+}
+
+
+/* 13. OPENING SURPRISE PAGE */
+
+.surprise-card {
+    width: 100%;
+
+    max-width: 550px;
+
+    padding: 40px 25px;
+
+    border-radius: 30px;
+
+    background: rgba(180, 220, 255, 0.18);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.5);
+
+    box-shadow: 0 10px 40px rgba(0,30,90,0.4);
+
+    animation: appear 1s ease;
+}
+
+.surprise-card h1 {
+    color: white;
+
+    text-shadow: 0 0 15px #40bfff;
+}
+
+.surprise-card h2,
+.surprise-card h3 {
+    color: #ffffff;
+}
+
+.surprise-card p {
+    color: #e5f5ff;
+}
+
+.sender {
+    color: #d8f0ff;
+
+    font-size: 27px;
+
+    font-weight: bold;
+
+    margin: 20px;
+}
+
+.choice-buttons {
+    margin-top: 30px;
+}
+
+.teddy-section {
+    display: none;
+
+    margin-top: 25px;
+
+    animation: appear 1s ease;
+}
+
+.teddy {
+    font-size: 110px;
+
+    animation: bounce 1.5s infinite;
+}
+
+.teddy-section h2 {
+    color: #ffffff;
+
+    text-shadow: 0 0 15px #55baff;
+}
+
+
+/* 14. ANIMATIONS */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes glowEffect {
+    from {
+        text-shadow: 0 0 10px white;
+    }
+
+    to {
+        text-shadow:
+            0 0 20px white,
+            0 0 40px #1e90ff,
+            0 0 60px #00bfff;
+    }
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* 15. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .surprise-card {
+        padding: 25px 15px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+    .memory img {
+        height: 250px;
+    }
+
+    .letter {
+        padding: 18px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 13px 22px;
+    }
+
+    .birthday-cake {
+        font-size: 75px;
+    }
+
+    .teddy {
+        font-size: 90px;
+    }
+
+    .sender {
+        font-size: 23px;
+    }
+
+}
