@@ -548,3 +548,40 @@ button:hover {
     }
 
 }
+
+/* MEMORY VIDEO PLAYER */
+
+.video-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 10px;
+
+    background: rgba(255,255,255,0.15);
+    border: 2px solid #87ceeb;
+    border-radius: 20px;
+
+    box-shadow: 0 0 25px rgba(0,150,255,0.3);
+}
+
+.memory-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+
+    border-radius: 14px;
+    background: #071b3a;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .video-container {
+        padding: 5px;
+    }
+
+    .memory-video {
+        max-height: 300px;
+    }
+}
+
